@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="312" viewBox="0 0 760 312" role="img">
+<rect width="760" height="312" rx="18" fill="#04201d"/>
+<text x="36" y="48" font-family="sans-serif" font-size="24" font-weight="bold" fill="#ecfdf5">ARA 253 · progresso por lista</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#99f6e4">3 de 10 itens feitos · custo aberto R$ 2.364,80 · referência 2026-12-16</text>
+<text x="36" y="120" font-family="sans-serif" font-size="15" fill="#ccfbf1">Desejos do grupo</text>
+<rect x="36" y="128" width="560" height="16" rx="8" fill="#134e4a"/>
+<rect x="36" y="128" width="186.5" height="16" rx="8" fill="#a3e635"/>
+<text x="612" y="142" font-family="sans-serif" font-size="16" font-weight="bold" fill="#bef264">33.3%</text>
+<text x="36" y="184" font-family="sans-serif" font-size="15" fill="#ccfbf1">Mercado da casa</text>
+<rect x="36" y="192" width="560" height="16" rx="8" fill="#134e4a"/>
+<rect x="36" y="192" width="140.0" height="16" rx="8" fill="#a3e635"/>
+<text x="612" y="206" font-family="sans-serif" font-size="16" font-weight="bold" fill="#bef264">25.0%</text>
+<text x="36" y="248" font-family="sans-serif" font-size="15" fill="#ccfbf1">Mutirão do sábado</text>
+<rect x="36" y="256" width="560" height="16" rx="8" fill="#134e4a"/>
+<rect x="36" y="256" width="186.5" height="16" rx="8" fill="#a3e635"/>
+<text x="612" y="270" font-family="sans-serif" font-size="16" font-weight="bold" fill="#bef264">33.3%</text>
+</svg>

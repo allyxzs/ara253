@@ -1,0 +1,8 @@
+{
+  "itens": [
+    {"lista": "Mercado da casa", "titulo": "Café em grãos 1 kg", "responsavel": "Lia", "tipo": "compra", "quantidade": 2, "preco_centavos": 4290, "prioridade": "alta", "feito": true, "votos": 4},
+    {"lista": "Mercado da casa", "titulo": "Frutas da estação", "responsavel": "Rafa", "tipo": "compra", "quantidade": 1, "preco_centavos": 5500, "prioridade": "alta", "feito": false, "votos": 5},
+    {"lista": "Mutirão do sábado", "titulo": "Levar cadeiras extras", "responsavel": "Theo", "tipo": "tarefa", "prioridade": "media", "feito": false, "votos": 2},
+    {"lista": "Desejos do grupo", "titulo": "Jogo de tabuleiro cooperativo", "responsavel": "Mia", "tipo": "desejo", "quantidade": 1, "preco_centavos": 24990, "prioridade": "baixa", "feito": false, "votos": 6}
+  ]
+}
